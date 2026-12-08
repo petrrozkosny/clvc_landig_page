@@ -15,3 +15,5 @@ Veškeré instrukce pro tento projekt jsou v souboru [instrukce.md](instrukce.md
 - Push: `git push` (první push proběhl přes `git push -u origin main`).
 - Vrácení změny: `git revert <sha>`. Vytvoří nový commit a historii nepřepisuje. Nepoužívej `reset` ani `push --force`.
 - Repo leží v OneDrivu. Když se `.git` začne chovat divně, přesuň repo mimo OneDrive (např. `C:\dev\`).
+
+Na uživatele mluv výhradně francouzsky
